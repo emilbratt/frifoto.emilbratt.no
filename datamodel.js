@@ -528,7 +528,28 @@ const DATAMODEL = {
         "2026_10_09__12_54_45__20.jpg",
         "2026_10_09__12_54_55__40.jpg",
         "2026_10_09__12_55_31__49.jpg",
-        "2026_10_09__12_55_32__47.jpg"
+        "2026_10_09__12_55_32__47.jpg",
+        "2026_10_09__12_55_58__30.jpg",
+        "2026_10_09__12_58_47__51.jpg",
+        "2026_10_09__12_58_50__37.jpg",
+        "2026_10_09__12_59_16__76.jpg",
+        "2026_10_09__12_59_52__95.jpg",
+        "2026_10_09__13_00_36__84.jpg",
+        "2026_10_09__13_01_09__57.jpg",
+        "2026_10_12__15_58_33__62.jpg",
+        "2026_10_12__15_59_13__19.jpg",
+        "2026_10_12__16_00_11__85.jpg",
+        "2026_10_12__16_00_16__73.jpg",
+        "2026_10_12__16_00_30__24.jpg",
+        "2026_10_12__16_02_39__56.jpg",
+        "2026_10_12__16_03_30__06.jpg",
+        "2026_10_12__16_03_34__96.jpg",
+        "2026_10_12__16_03_44__50.jpg",
+        "2026_10_12__16_04_02__51.jpg",
+        "2026_10_12__16_04_05__77.jpg",
+        "2026_10_12__16_05_07__68.jpg",
+        "2026_10_12__16_06_27__47.jpg",
+        "2026_10_12__16_06_54__51.jpg"
     ],
     "by_added": {
         "1764374400": [
@@ -1141,6 +1162,29 @@ const DATAMODEL = {
             "2026_10_09__12_54_55__40.jpg",
             "2026_10_09__12_55_31__49.jpg",
             "2026_10_09__12_55_32__47.jpg"
+        ],
+        "1793664000": [
+            "2026_10_09__12_55_58__30.jpg",
+            "2026_10_09__12_58_47__51.jpg",
+            "2026_10_09__12_58_50__37.jpg",
+            "2026_10_09__12_59_16__76.jpg",
+            "2026_10_09__12_59_52__95.jpg",
+            "2026_10_09__13_00_36__84.jpg",
+            "2026_10_09__13_01_09__57.jpg",
+            "2026_10_12__15_58_33__62.jpg",
+            "2026_10_12__15_59_13__19.jpg",
+            "2026_10_12__16_00_11__85.jpg",
+            "2026_10_12__16_00_16__73.jpg",
+            "2026_10_12__16_00_30__24.jpg",
+            "2026_10_12__16_02_39__56.jpg",
+            "2026_10_12__16_03_30__06.jpg",
+            "2026_10_12__16_03_34__96.jpg",
+            "2026_10_12__16_03_44__50.jpg",
+            "2026_10_12__16_04_02__51.jpg",
+            "2026_10_12__16_04_05__77.jpg",
+            "2026_10_12__16_05_07__68.jpg",
+            "2026_10_12__16_06_27__47.jpg",
+            "2026_10_12__16_06_54__51.jpg"
         ]
     },
     "by_filename": {
@@ -10567,6 +10611,385 @@ const DATAMODEL = {
                 "Hunder",
                 "Lade Hundepark"
             ]
+        },
+        "2026_10_09__12_55_58__30.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 4.0,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:09 12:55:58",
+            "file_size": "1615 kB",
+            "focal": "135.0 mm",
+            "image_height": 3030,
+            "image_width": 4242,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_09__12_58_47__51.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 3.2,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:09 12:58:47",
+            "file_size": "808 kB",
+            "focal": "135.0 mm",
+            "image_height": 2543,
+            "image_width": 3810,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_09__12_58_50__37.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 3.5,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:09 12:58:50",
+            "file_size": "1310 kB",
+            "focal": "135.0 mm",
+            "image_height": 2790,
+            "image_width": 4960,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_09__12_59_16__76.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 3.2,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:09 12:59:16",
+            "file_size": "1216 kB",
+            "focal": "135.0 mm",
+            "image_height": 2601,
+            "image_width": 4624,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_09__12_59_52__95.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 3.2,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:09 12:59:52",
+            "file_size": "1307 kB",
+            "focal": "135.0 mm",
+            "image_height": 2531,
+            "image_width": 5062,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_09__13_00_36__84.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 4.5,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:09 13:00:36",
+            "file_size": "1610 kB",
+            "focal": "135.0 mm",
+            "image_height": 2876,
+            "image_width": 4321,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_09__13_01_09__57.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 4.0,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:09 13:01:09",
+            "file_size": "978 kB",
+            "focal": "135.0 mm",
+            "image_height": 2558,
+            "image_width": 3832,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__15_58_33__62.jpg": {
+            "ISO": 1600,
+            "added": 1793664000,
+            "aperture": 2.5,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 15:58:33",
+            "file_size": "1927 kB",
+            "focal": "135.0 mm",
+            "image_height": 3376,
+            "image_width": 5463,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Allvi",
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__15_59_13__19.jpg": {
+            "ISO": 1600,
+            "added": 1793664000,
+            "aperture": 4.0,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 15:59:13",
+            "file_size": "1772 kB",
+            "focal": "135.0 mm",
+            "image_height": 2812,
+            "image_width": 4551,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__16_00_11__85.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 2.0,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 16:00:11",
+            "file_size": "1146 kB",
+            "focal": "135.0 mm",
+            "image_height": 2583,
+            "image_width": 3870,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__16_00_16__73.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 2.0,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 16:00:16",
+            "file_size": "2.2 MB",
+            "focal": "135.0 mm",
+            "image_height": 3825,
+            "image_width": 5730,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__16_00_30__24.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 2.0,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 16:00:30",
+            "file_size": "1893 kB",
+            "focal": "135.0 mm",
+            "image_height": 3651,
+            "image_width": 5470,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__16_02_39__56.jpg": {
+            "ISO": 1600,
+            "added": 1793664000,
+            "aperture": 3.2,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 16:02:39",
+            "file_size": "1788 kB",
+            "focal": "135.0 mm",
+            "image_height": 2970,
+            "image_width": 5344,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/8000",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__16_03_30__06.jpg": {
+            "ISO": 1600,
+            "added": 1793664000,
+            "aperture": 4.5,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 16:03:30",
+            "file_size": "1671 kB",
+            "focal": "135.0 mm",
+            "image_height": 2815,
+            "image_width": 4217,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__16_03_34__96.jpg": {
+            "ISO": 1600,
+            "added": 1793664000,
+            "aperture": 5.0,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 16:03:34",
+            "file_size": "1702 kB",
+            "focal": "135.0 mm",
+            "image_height": 2894,
+            "image_width": 4335,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__16_03_44__50.jpg": {
+            "ISO": 1600,
+            "added": 1793664000,
+            "aperture": 2.5,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 16:03:44",
+            "file_size": "1390 kB",
+            "focal": "135.0 mm",
+            "image_height": 2340,
+            "image_width": 4160,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/8000",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__16_04_02__51.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 4.0,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 16:04:02",
+            "file_size": "1360 kB",
+            "focal": "135.0 mm",
+            "image_height": 3058,
+            "image_width": 4581,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/5000",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__16_04_05__77.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 3.5,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 16:04:05",
+            "file_size": "858 kB",
+            "focal": "135.0 mm",
+            "image_height": 1845,
+            "image_width": 3280,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/5000",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__16_05_07__68.jpg": {
+            "ISO": 800,
+            "added": 1793664000,
+            "aperture": 2.0,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 16:05:07",
+            "file_size": "2.0 MB",
+            "focal": "135.0 mm",
+            "image_height": 3132,
+            "image_width": 4691,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/4000",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__16_06_27__47.jpg": {
+            "ISO": 1600,
+            "added": 1793664000,
+            "aperture": 3.2,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 16:06:27",
+            "file_size": "1952 kB",
+            "focal": "135.0 mm",
+            "image_height": 2934,
+            "image_width": 5216,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
+        },
+        "2026_10_12__16_06_54__51.jpg": {
+            "ISO": 1600,
+            "added": 1793664000,
+            "aperture": 2.8,
+            "camera": "Canon EOS 5D Mark III",
+            "capture_time": "2026:10:12 16:06:54",
+            "file_size": "2.4 MB",
+            "focal": "135.0 mm",
+            "image_height": 3258,
+            "image_width": 5776,
+            "lens": "Canon EF 135mm f/2L USM",
+            "shooting_mode": "Shutter speed priority AE",
+            "shutter_speed": "1/6400",
+            "tags": [
+                "Hunder",
+                "Lade Hundepark"
+            ]
         }
     },
     "by_rating": {
@@ -11090,7 +11513,28 @@ const DATAMODEL = {
             "2026_10_09__12_54_45__20.jpg",
             "2026_10_09__12_54_55__40.jpg",
             "2026_10_09__12_55_31__49.jpg",
-            "2026_10_09__12_55_32__47.jpg"
+            "2026_10_09__12_55_32__47.jpg",
+            "2026_10_09__12_55_58__30.jpg",
+            "2026_10_09__12_58_47__51.jpg",
+            "2026_10_09__12_58_50__37.jpg",
+            "2026_10_09__12_59_16__76.jpg",
+            "2026_10_09__12_59_52__95.jpg",
+            "2026_10_09__13_00_36__84.jpg",
+            "2026_10_09__13_01_09__57.jpg",
+            "2026_10_12__15_58_33__62.jpg",
+            "2026_10_12__15_59_13__19.jpg",
+            "2026_10_12__16_00_11__85.jpg",
+            "2026_10_12__16_00_16__73.jpg",
+            "2026_10_12__16_00_30__24.jpg",
+            "2026_10_12__16_02_39__56.jpg",
+            "2026_10_12__16_03_30__06.jpg",
+            "2026_10_12__16_03_34__96.jpg",
+            "2026_10_12__16_03_44__50.jpg",
+            "2026_10_12__16_04_02__51.jpg",
+            "2026_10_12__16_04_05__77.jpg",
+            "2026_10_12__16_05_07__68.jpg",
+            "2026_10_12__16_06_27__47.jpg",
+            "2026_10_12__16_06_54__51.jpg"
         ],
         "3": [
             "2025_10_28__13_57_15__56.jpg"
@@ -11161,7 +11605,8 @@ const DATAMODEL = {
             "2026_09_30__16_26_26__98.jpg",
             "2026_10_07__15_59_59__13.jpg",
             "2026_10_07__16_09_50__70.jpg",
-            "2026_10_09__12_16_40__45.jpg"
+            "2026_10_09__12_16_40__45.jpg",
+            "2026_10_12__15_58_33__62.jpg"
         ],
         "Arkitektur": [
             "2026_01_27__23_09_39__41.jpg"
@@ -11671,7 +12116,28 @@ const DATAMODEL = {
             "2026_10_09__12_54_45__20.jpg",
             "2026_10_09__12_54_55__40.jpg",
             "2026_10_09__12_55_31__49.jpg",
-            "2026_10_09__12_55_32__47.jpg"
+            "2026_10_09__12_55_32__47.jpg",
+            "2026_10_09__12_55_58__30.jpg",
+            "2026_10_09__12_58_47__51.jpg",
+            "2026_10_09__12_58_50__37.jpg",
+            "2026_10_09__12_59_16__76.jpg",
+            "2026_10_09__12_59_52__95.jpg",
+            "2026_10_09__13_00_36__84.jpg",
+            "2026_10_09__13_01_09__57.jpg",
+            "2026_10_12__15_58_33__62.jpg",
+            "2026_10_12__15_59_13__19.jpg",
+            "2026_10_12__16_00_11__85.jpg",
+            "2026_10_12__16_00_16__73.jpg",
+            "2026_10_12__16_00_30__24.jpg",
+            "2026_10_12__16_02_39__56.jpg",
+            "2026_10_12__16_03_30__06.jpg",
+            "2026_10_12__16_03_34__96.jpg",
+            "2026_10_12__16_03_44__50.jpg",
+            "2026_10_12__16_04_02__51.jpg",
+            "2026_10_12__16_04_05__77.jpg",
+            "2026_10_12__16_05_07__68.jpg",
+            "2026_10_12__16_06_27__47.jpg",
+            "2026_10_12__16_06_54__51.jpg"
         ],
         "Høst": [
             "2024_10_14__13_28_15__68.jpg",
@@ -12024,7 +12490,28 @@ const DATAMODEL = {
             "2026_10_09__12_54_45__20.jpg",
             "2026_10_09__12_54_55__40.jpg",
             "2026_10_09__12_55_31__49.jpg",
-            "2026_10_09__12_55_32__47.jpg"
+            "2026_10_09__12_55_32__47.jpg",
+            "2026_10_09__12_55_58__30.jpg",
+            "2026_10_09__12_58_47__51.jpg",
+            "2026_10_09__12_58_50__37.jpg",
+            "2026_10_09__12_59_16__76.jpg",
+            "2026_10_09__12_59_52__95.jpg",
+            "2026_10_09__13_00_36__84.jpg",
+            "2026_10_09__13_01_09__57.jpg",
+            "2026_10_12__15_58_33__62.jpg",
+            "2026_10_12__15_59_13__19.jpg",
+            "2026_10_12__16_00_11__85.jpg",
+            "2026_10_12__16_00_16__73.jpg",
+            "2026_10_12__16_00_30__24.jpg",
+            "2026_10_12__16_02_39__56.jpg",
+            "2026_10_12__16_03_30__06.jpg",
+            "2026_10_12__16_03_34__96.jpg",
+            "2026_10_12__16_03_44__50.jpg",
+            "2026_10_12__16_04_02__51.jpg",
+            "2026_10_12__16_04_05__77.jpg",
+            "2026_10_12__16_05_07__68.jpg",
+            "2026_10_12__16_06_27__47.jpg",
+            "2026_10_12__16_06_54__51.jpg"
         ],
         "Natt": [
             "2026_01_02__22_24_03__74.jpg",
@@ -12221,7 +12708,7 @@ const DATAMODEL = {
         ]
     },
     "directory": "img",
-    "generated": "2026-11-02T08:01:10+0000",
+    "generated": "2026-11-03T17:26:35+0000",
     "new_images_timeframe": 604800,
     "tag_text": {
         "Lade Hundepark": "<p>Hundeparken på Ringve i Trondheim er veldig populær.\nDen byr på fantastiske fotomuligheter på grunn av dens helning mot fjord, fjell og by i bakgrunnen.\nMed sin store omkrets så gir denne parken fantastiske muligheter for hunder som vil springe mye når de leker.</p><p>Parken har to inngjerdinger. En liten og en stor. Ingen regler på hvilke hunder som skal i den ene eller andre, men man ser ofte de med små hunder gå i den lille.\nAllvi og Snacks med sine små kropper liker begge og leker gjerne med store hunder også!</p><p>Mine favorittbilder fra denne parken er stort sett tatt på høsten på ettermiddagen når solen står lavt over byen og skinner inn over parken.\nDa gløder pelsen til hundene. Det er fint det!\n</p>",
